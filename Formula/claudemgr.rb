@@ -1,5 +1,5 @@
 # handpape/homebrew-tap 의 Formula/claudemgr.rb 원본 (템플릿).
-# 0.1.0 / 94ec62c90b103520eb50004374f370cd511c397cb847db647ecd45b5faefd147 / f832121dbca8f00c78a5ba1a606ce285f8f665592f6ee95c4ad923fca266d80b 은 packaging/release.sh 가 채운다.
+# 버전 · sha256 자리표시(밑줄 둘로 감싼 이름)는 packaging/release.sh 가 릴리스 때 채운다.
 # 미리 빌드한 실행 파일(GitHub 릴리스, .github/workflows/release.yml)을 받으므로 Rust 빌드가 없다.
 class Claudemgr < Formula
   desc "Terminal app to view and manage Claude Code settings, plugins, skills and MCP"
