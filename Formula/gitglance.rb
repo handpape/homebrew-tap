@@ -1,19 +1,19 @@
 # handpape/homebrew-tap 의 Formula/gitglance.rb 원본 (템플릿).
-# 0.1.1 / e65a42d3e1bb4e7cef9f63d51bf89fbdf705f0ad3be4b513f9e2e11d9b3931a3 / 98b2e02ff6d65dece61c1d24a36b2d1c0813ebe58c2da2b4d2ece0dab145085e 은 packaging/release.sh 가 채운다.
+# 0.2.0 / 40a2591a85570bfa146e2c26f92750f6bc9efbf0323cee91c73f607069f5ea46 / 5385e0a7b20a76b3f2e804f75bdf9dfddfd4e0b5267489909f4c90508570e2b3 은 packaging/release.sh 가 채운다.
 # 미리 빌드한 실행 파일(GitHub 릴리스, .github/workflows/release.yml)을 받으므로 Rust 빌드가 없다.
 class Gitglance < Formula
   desc "Terminal dashboard for uncommitted and unpushed work across many git repos"
   homepage "https://github.com/handpape/gitglance"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/handpape/gitglance/releases/download/v0.1.1/gitglance-v0.1.1-aarch64-apple-darwin.tar.gz"
-    sha256 "e65a42d3e1bb4e7cef9f63d51bf89fbdf705f0ad3be4b513f9e2e11d9b3931a3"
+    url "https://github.com/handpape/gitglance/releases/download/v0.2.0/gitglance-v0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "40a2591a85570bfa146e2c26f92750f6bc9efbf0323cee91c73f607069f5ea46"
   end
   on_intel do
-    url "https://github.com/handpape/gitglance/releases/download/v0.1.1/gitglance-v0.1.1-x86_64-apple-darwin.tar.gz"
-    sha256 "98b2e02ff6d65dece61c1d24a36b2d1c0813ebe58c2da2b4d2ece0dab145085e"
+    url "https://github.com/handpape/gitglance/releases/download/v0.2.0/gitglance-v0.2.0-x86_64-apple-darwin.tar.gz"
+    sha256 "5385e0a7b20a76b3f2e804f75bdf9dfddfd4e0b5267489909f4c90508570e2b3"
   end
 
   depends_on :macos
