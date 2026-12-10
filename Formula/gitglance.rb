@@ -10,11 +10,11 @@ class Gitglance < Formula
 
   # on_arm/on_intel 안에 url 을 두면 brew audit 가 막는다 → if 로 나눈다
   if Hardware::CPU.arm?
-    url "https://github.com/handpape/gitglance/releases/download/v0.3.0/gitglance-v0.3.0-aarch64-apple-darwin.tar.gz"
-    sha256 "949c86d056a0285146f8f60b247873d6bf1232f275c738b166eed2e8eb373962"
+    url "https://github.com/handpape/gitglance/releases/download/v0.4.0/gitglance-v0.4.0-aarch64-apple-darwin.tar.gz"
+    sha256 "a934e0191d48ce625dd4bc258b44d78d264fafcfd1f71efe6a3fbe202e5f9a89"
   else
-    url "https://github.com/handpape/gitglance/releases/download/v0.3.0/gitglance-v0.3.0-x86_64-apple-darwin.tar.gz"
-    sha256 "c51bdf2d6ecd8a0305a1e3d20e1fcc67c2a8dcf0442dde9529fed7d7c0e925fc"
+    url "https://github.com/handpape/gitglance/releases/download/v0.4.0/gitglance-v0.4.0-x86_64-apple-darwin.tar.gz"
+    sha256 "2684ec669353957a4b88cbef42982bd24b1dddad770d3107d80a855c93284f99"
   end
 
   def install
