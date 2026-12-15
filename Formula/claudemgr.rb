@@ -10,11 +10,11 @@ class Claudemgr < Formula
 
   # on_arm/on_intel 안에 url 을 두면 brew audit 가 막는다 → if 로 나눈다
   if Hardware::CPU.arm?
-    url "https://github.com/handpape/claudemgr/releases/download/v0.2.0/claudemgr-v0.2.0-aarch64-apple-darwin.tar.gz"
-    sha256 "e5db9634725f7d9c43bd50bb4badb3ea6e4e72953015fddcef7af581ff93a1d3"
+    url "https://github.com/handpape/claudemgr/releases/download/v0.3.0/claudemgr-v0.3.0-aarch64-apple-darwin.tar.gz"
+    sha256 "ec6bb8d31b0f1c4c89d8ca0e41c8bbc7964405f18254963685383781941e3a14"
   else
-    url "https://github.com/handpape/claudemgr/releases/download/v0.2.0/claudemgr-v0.2.0-x86_64-apple-darwin.tar.gz"
-    sha256 "207f9735bd858d4d7380f20b84df41d84d814d0ededb7d4b78811accd9f83949"
+    url "https://github.com/handpape/claudemgr/releases/download/v0.3.0/claudemgr-v0.3.0-x86_64-apple-darwin.tar.gz"
+    sha256 "c04f049e5fbe14be949fa49a45419cc9a2bf348052e681d1f4304a2f3dbd24ef"
   end
 
   def install
